@@ -3,101 +3,199 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f6ee">
   <title>WordArrival – Learn Korean Words While You Work</title>
-  <meta name="description" content="Learn Korean while you work. Choose a word’s meaning, then fill in a Korean sentence when it comes up for review. Try a question or get the free desktop app.">
+  <meta name="description" content="See how WordArrival fits Korean practice into your workday. Watch the 14-second demo, try a word, and get the free desktop app for Mac or Windows.">
   <link rel="canonical" href="https://wordarrival.com/">
+  <link rel="icon" type="image/png" href="https://wordarrival.com/learn-korean/swallow.png">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="WordArrival">
   <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="WordArrival – Learn Korean while you work">
+  <meta property="og:description" content="A Korean word arrives while you work. See it in action and try a question for yourself. Free for Mac and Windows.">
   <meta property="og:url" content="https://wordarrival.com/">
-  <meta property="og:title" content="WordArrival – Learn Korean Words While You Work">
-  <meta property="og:description" content="Learn a Korean word while you work. When it comes up for review, fill in the blank in a Korean sentence. Try it in your browser or get the free app for Mac or Windows.">
   <meta property="og:image" content="https://wordarrival.com/learn-korean/seoul-postcard-v1.jpg">
-  <meta property="og:image:secure_url" content="https://wordarrival.com/learn-korean/seoul-postcard-v1.jpg">
-  <meta property="og:image:type" content="image/jpeg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="A swallow carrying a red envelope above the rooftops of Seoul.">
+  <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A swallow carrying a red letter over the rooftops of Seoul.">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="WordArrival – Learn Korean Words While You Work">
-  <meta name="twitter:description" content="Learn a Korean word while you work. When it comes up for review, fill in the blank in a Korean sentence. Try it in your browser or get the free app for Mac or Windows.">
+  <meta name="twitter:title" content="WordArrival – Learn Korean while you work">
+  <meta name="twitter:description" content="Watch a short demo and get WordArrival for your desktop.">
   <meta name="twitter:image" content="https://wordarrival.com/learn-korean/seoul-postcard-v1.jpg">
-  <meta name="twitter:image:alt" content="A swallow carrying a red envelope above the rooftops of Seoul.">
-  <link rel="icon" href="/learn-korean/swallow.png" type="image/png">
-  <link rel="stylesheet" href="/learn-korean/site-v2.css?v=desktop-1">
-  <script defer src="/learn-korean/download-count.js?v=mac-count-2"></script>
-  <style>.try-question { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; }</style>
+  <style>
+:root{color-scheme:light;--paper:#faf8f0;--ink:#1d3444;--red:#aa3b2b;--red-dark:#873022;--sub:#4c5a5b;--line:#d7d5c8;--wash:#f0efe5;--serif:Georgia,"Times New Roman",serif;--sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-padding-top:1.2rem}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.55 var(--sans);-webkit-font-smoothing:antialiased}button{font:inherit;cursor:pointer}a{color:inherit;text-underline-offset:.18em}a:hover{color:var(--red)}a:focus-visible,button:focus-visible,summary:focus-visible,video:focus-visible{outline:3px solid #206779;outline-offset:4px}.wrap{width:min(1248px,calc(100% - clamp(36px,8vw,140px)));margin-inline:auto}
+[hidden]{display:none!important}.sr,.skip:not(:focus){position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}.skip:focus{position:absolute;z-index:4;left:1rem;top:.5rem;background:white;padding:.6rem 1rem}
+.navigation,.foot{display:flex;align-items:center;justify-content:space-between;gap:1.6rem}.navigation{min-height:82px;border-bottom:1px solid var(--line)}.wordmark,.card-brand{display:inline-flex;align-items:center;gap:.55rem}.wordmark{font:600 1.48rem/1 var(--serif);text-decoration:none;letter-spacing:-.045em}.wordmark img,.card-brand img{object-fit:contain}.navigation nav,.foot nav{display:flex;align-items:center;flex-wrap:wrap;gap:1.7rem}.navigation nav a,.foot nav a{font-weight:550;text-decoration:none}.navigation nav a{font-size:.91rem}.navigation nav a:hover,.foot nav a:hover{text-decoration:underline}
+.hero{display:grid;grid-template-columns:minmax(0,.81fr) minmax(0,1.19fr);align-items:center;gap:clamp(28px,4vw,64px);padding-block:clamp(54px,6vw,94px) clamp(50px,5.5vw,86px)}.lead{padding-bottom:1.2rem}h1,h2{font-family:var(--serif);font-weight:400;margin:0;letter-spacing:-.059em}h1{font-size:clamp(50px,4.8vw,72px);line-height:1.045}h1 em,h2 em{font-weight:400;color:var(--red)}.intro{font-size:clamp(17px,1.48vw,21px);max-width:36ch;line-height:1.55;color:var(--sub);margin:1.45rem 0 0}.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:1.9rem}.action{display:inline-flex;align-items:center;justify-content:center;gap:.72rem;min-height:49px;padding:.7rem 1.12rem;border:1px solid;border-radius:7px;text-decoration:none;font-weight:660;font-size:.96rem}.action span{font:600 1.16rem/1 var(--sans)}.primary{background:var(--red);border-color:var(--red);color:#fff}.primary:hover{background:var(--red-dark);border-color:var(--red-dark);color:white}.secondary{color:var(--ink);border-color:#8d9998;background:transparent}.secondary:hover{color:var(--ink);background:#efeee4;border-color:#4c5d63}.compat{font-size:.84rem;color:var(--sub);margin:.85rem 0 0}
+.film{margin:0;min-width:0}.screen{position:relative;isolation:isolate;overflow:hidden;border-radius:13px;background:#74948a;border:1px solid #718d81;box-shadow:0 9px 27px -16px #1a383b66;line-height:0}video{display:block;width:100%;height:auto;aspect-ratio:8/5;background:#78988d}.film-cover{position:absolute;inset:0;border:0;background:transparent;color:white;display:flex;align-items:flex-end;justify-content:flex-start;text-align:left;padding:clamp(12px,1.4vw,22px);width:100%}.film-cover:focus-visible{outline-offset:-5px}.play-pill{display:inline-flex;align-items:center;gap:.62rem;min-height:43px;padding:.5rem .92rem .5rem .65rem;border-radius:999px;background:#203942;color:white;box-shadow:0 2px 9px #172e373a;font-weight:650;font-size:.9rem;line-height:1.2}.film-cover:hover .play-pill{background:#132d35}.play-icon{display:grid;place-items:center;width:23px;height:23px;border-radius:100%;color:#1e373f;background:#f7f5e9;font-size:11px;padding-left:2px}.duration{font-variant-numeric:tabular-nums;border-left:1px solid #829498;padding-left:.56rem;color:#e6e9dd;font-size:.82rem}.film figcaption{display:flex;justify-content:space-between;gap:1rem;color:#576563;margin-top:.55rem;font-size:.79rem}.film figcaption span:last-child{color:#576563}#video-fallback{font-size:.9rem}.screen.at-rest video::-webkit-media-controls{display:none}
+.practice{border-block:1px solid var(--line);background:var(--wash)}.sample-grid,.install{display:grid;grid-template-columns:minmax(0,.81fr) minmax(0,1.19fr);align-items:center;gap:clamp(28px,4vw,64px);padding-block:clamp(42px,5.4vw,78px)}
+h2{font-size:clamp(36px,3.7vw,54px);line-height:1.06}.sample-copy p,.install-intro p{font-size:1.03rem;line-height:1.6;color:var(--sub);max-width:34ch;margin:1.08rem 0 1.05rem}.quiet-link{font-size:.91rem;font-weight:620}.quiet-link span{display:inline-block;margin-left:.15rem}.card{border:1px solid #c9c8b7;border-radius:11px;box-shadow:0 5px 0 #d9d8ca;background:#fffdf6;position:relative;overflow:hidden;padding:clamp(18px,2.4vw,32px)}.card:before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:repeating-linear-gradient(122deg,var(--red) 0 12px,transparent 12px 25px,var(--ink) 25px 37px,transparent 37px 50px)}.card-head{display:flex;align-items:center;justify-content:space-between;gap:.65rem}.card-brand{font-size:.88rem;line-height:1.2;font-weight:690}.mode{color:var(--sub);font-size:.82rem;white-space:nowrap}.sentence{font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-weight:450;letter-spacing:-.035em;font-size:clamp(22px,2.05vw,31px);line-height:1.46;word-break:keep-all;overflow-wrap:anywhere;margin:1.15rem 0 .93rem}.sentence strong{text-decoration:underline;text-decoration-color:var(--red);text-underline-offset:.15em}.sentence:focus{outline:0}.ask{font-size:.92rem;margin:0 0 .7rem;font-weight:620}.options{display:grid;grid-template-columns:1fr 1fr;gap:7px}.options button{min-height:41px;padding:.36rem .65rem;background:#fffef9;color:var(--ink);border:1px solid #b7bdb2;border-radius:6px;line-height:1.25;font-size:.96rem}.options button:hover:enabled{border-color:#46645e;background:#f3f4eb}.options button:disabled{cursor:default;opacity:1}.options .correct{color:#204c38;background:#e1eddd;border-color:#74957b}.options .wrong{color:#813426;background:#f7e6dc;border-color:#b77a68}.result:not(:empty){border-top:1px solid var(--line);margin-top:1rem;padding-top:.82rem}.result strong{font-size:.94rem}.result p{margin:.18rem 0 .2rem;color:var(--sub);font-size:.94rem}.next{display:inline-flex;align-items:center;color:white;background:var(--ink);border:0;min-height:38px;border-radius:6px;font-size:.9rem;padding:.38rem .85rem;margin-top:.65rem}.next:hover{background:#34515e}
+.install{align-items:start}.install-intro p{margin-bottom:0}.install-steps{border-top:1px solid var(--line)}details{border-bottom:1px solid var(--line);padding:0 1px}summary{display:flex;align-items:center;gap:.75rem;position:relative;padding:1.1rem 1.7rem 1.1rem 0;cursor:pointer;list-style:none;font-weight:650}summary::-webkit-details-marker{display:none}summary:after{content:"+";position:absolute;right:.15rem;font-size:1.3rem;font-weight:400;color:var(--red)}details[open]>summary:after{content:"−"}.system{font-size:.85rem;font-weight:400;color:var(--sub)}details ol{padding-left:1.2rem}details ol,details p{margin:.15rem 0 1rem;color:var(--sub);font-size:.94rem}details li+li{margin-top:.5rem}
+footer{border-top:1px solid var(--line)}.foot{padding-block:1.6rem 2rem}.foot-name{font:600 1.08rem var(--serif);letter-spacing:-.025em}.foot-name span{font-family:var(--sans);font-weight:450;font-size:.85rem;letter-spacing:0;color:var(--sub)}.foot nav{gap:1.2rem}.foot nav a{font-size:.83rem;color:var(--sub)}
+@media(max-width:920px){.hero,.sample-grid,.install{grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:26px}.actions{gap:8px}.action{font-size:.9rem;padding:.62rem .76rem}.lead{padding:0}.intro{font-size:1.06rem}}
+@media(max-width:760px){.navigation{min-height:66px}.navigation nav{gap:1rem}.hero,.sample-grid,.install{grid-template-columns:1fr}.hero{gap:1.8rem;padding-block:2.6rem 2.4rem}.lead{max-width:38rem}h1{font-size:clamp(52px,9vw,71px)}.intro{margin-top:1rem;max-width:43ch}.actions{margin-top:1.35rem}.sample-grid,.install{gap:1.45rem}.sample-copy h2 br{display:none}.sample-copy p{max-width:45ch;margin:.7rem 0}.foot{align-items:flex-start;flex-direction:column;gap:1rem}.sample-copy h2 em:before{content:" "}.card{padding:21px}.film figcaption{font-size:.77rem}.compat{font-size:.8rem}}
+@media(max-width:390px){.wordmark{font-size:1.13rem;gap:.28rem}.wordmark img{width:30px;height:30px}.navigation nav{gap:.72rem}.navigation nav a{font-size:.8rem}.navigation{gap:.6rem}.actions{gap:6px}.action{padding:.55rem .58rem;font-size:.86rem;gap:.35rem}.card{padding:16px}.mode{font-size:.75rem}.card-brand{gap:.25rem}.install-steps summary{font-size:.93rem}.system{font-size:.74rem}.foot nav{gap:.95rem}.play-pill{min-height:37px;font-size:.80rem}}
+
+.cover-image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-1}.film-cover{isolation:isolate}.play-pill{position:relative} @media print{*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+
+  </style>
 </head>
 <body>
-  <header><nav class="frame" aria-label="Main navigation">
-    <a class="brand" href="/"><img src="/learn-korean/swallow.png" width="40" height="40" alt="">WordArrival</a>
-    <div class="links">
-      <a class="install-link" href="#install">How to install</a>
-      <a class="coffee" href="https://buymeacoffee.com/wordarrival"><span aria-hidden="true">☕</span> Buy me a coffee</a>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap navigation">
+  <a class="wordmark" href="#main" aria-label="WordArrival home"><img src="korean-demo/swallow.png" width="42" height="42" alt=""><span>WordArrival</span></a>
+  <nav aria-label="Main navigation"><a href="#practice">Try a word</a><a href="#install">How to install</a></nav>
+</header>
+<main id="main">
+  <section class="hero wrap" aria-labelledby="headline">
+    <div class="lead">
+      <h1 id="headline">A little Korean<br><em>while you work.</em></h1>
+      <p class="intro">A Korean sentence pops up at the interval you choose. Pick what the word means, then get back to what you were doing.</p>
+      <div id="downloads" class="actions">
+        <a class="action primary" href="https://github.com/WordArrival/wordarrival.com/releases/download/learn-korean-v1.1.2/WordArrival-Learn-Korean-1.1.2-arm64.dmg">Download for Mac <span aria-hidden="true">↓</span></a>
+        <a class="action secondary" href="https://apps.microsoft.com/store/detail/9NZ8K671JN5Z">Get it for Windows <span aria-hidden="true">↗</span></a>
+      </div>
+      <p class="compat">Free for Apple silicon Macs and Windows 10 or 11.</p>
     </div>
-    <a class="wa-instagram" href="https://www.instagram.com/wordarrival.official/" target="_blank" rel="noopener noreferrer" aria-label="WordArrival on Instagram (opens in a new tab)" title="@wordarrival.official"><span class="wa-camera" aria-hidden="true"><span class="wa-lens"></span></span><span>Instagram</span></a>
-  </nav></header>
-  <main class="frame">
-    <section class="hero" aria-labelledby="headline">
-      <div class="copy">
-        <h1 id="headline"><span class="first">Learn Korean,</span> <span class="second">one sentence at a time.</span></h1>
-        <p class="intro">A Korean sentence pops up while you work. The first time you see a word, choose its English meaning. When it comes back for review, pick the Korean expression that fills the blank.</p>
-        <div class="download-options" id="downloads">
-          <div class="download-option">
-            <a class="download" href="https://github.com/WordArrival/wordarrival.com/releases/download/learn-korean-v1.1.2/WordArrival-Learn-Korean-1.1.2-arm64.dmg">Download for Mac</a>
-            <small>Version 1.1.2 · Apple silicon · macOS 13 or later</small>
-            <small id="download-count" data-checked-at="2026-11-30T23:24:02Z" title="Direct Mac installer downloads across all versions. Last checked 2026-11-30 23:24 UTC.">15 Mac downloads</small>
-          </div>
-          <div class="download-option">
-            <a class="download download-windows" href="https://apps.microsoft.com/store/detail/9NZ8K671JN5Z">Download for Windows</a>
-            <small>Windows 10 or 11 · Microsoft Store</small>
-          </div>
-        </div>
-        <p class="try-question"><a class="textlink" href="/learn-korean/q.html#v2.630eb80db0510dc1.2301">Try a meaning question</a> <a class="textlink" href="/learn-korean/q.html#v3.630eb80db0510dc1.2031">Try a fill-in-the-blank review</a></p>
+    <figure class="film" aria-label="WordArrival on Mac">
+      <div class="screen">
+        <video id="film" width="1280" height="800" controls playsinline muted preload="none" poster="korean-demo/korean-at-work.jpg" aria-label="Watch WordArrival on Mac, 14 seconds" aria-describedby="film-description">
+          <source src="korean-demo/korean-at-work.mp4" type="video/mp4">
+          <a href="korean-demo/korean-at-work.mp4">Open the demo video</a>
+        </video>
+        <button type="button" class="film-cover" id="play" aria-controls="film" hidden>
+          <img class="cover-image" src="korean-demo/korean-at-work.jpg" width="1280" height="800" alt="" fetchpriority="high"><span class="play-pill"><span class="play-icon" aria-hidden="true">▶</span><span id="play-text">Watch the demo</span><span class="duration">0:14</span></span>
+        </button>
       </div>
-      <figure class="postcard"><img src="/learn-korean/seoul-postcard-v1.jpg" width="1200" height="630" alt="A swallow carrying a red letter over Seoul’s tiled rooftops and Namsan Tower."></figure>
-    </section>
-    <section class="study" aria-labelledby="study-title">
-      <div>
-        <h2 id="study-title">How reviews work</h2>
-        <p>First, you might see <span lang="ko">미뤘어요</span> in a sentence about moving rehearsal to Friday. Later, you’ll practice that word in a different situation by filling in a blank. After you answer, you’ll see the complete Korean sentence and its English translation.</p>
-        <dl class="facts">
-          <div><dt>Vocabulary</dt><dd>2,000 words, with fill-in-the-blank reviews for all 2,570 meanings.</dd></div>
-          <div><dt>Levels</dt><dd>Beginner, Intermediate, Advanced, or Mixed.</dd></div>
-          <div><dt>Your pace</dt><dd>Every 1, 5, 10, 15, 30, 45, or 60 minutes.</dd></div>
-          <div><dt>Review</dt><dd>Revisit tricky meanings after 10 PM or open Today’s review from the menu.</dd></div>
-        </dl>
+      <figcaption><span>The Mac app in action</span><span id="sound-note">Silent demo</span><a id="after-film" href="#downloads" hidden>Get the free app ↑</a></figcaption>
+      <p class="sr" id="film-description">While someone writes in a document, a Korean question appears in the upper-right corner. They select “postpone” for <span lang="ko">미뤘어요</span>, read the English translation, close the card, and continue writing.</p>
+      <p id="video-fallback" hidden>Playback unavailable. <a href="korean-demo/korean-at-work.mp4">Open the 14-second video</a>.</p>
+    </figure>
+  </section>
+  <section id="practice" class="practice">
+    <div class="wrap sample-grid">
+      <div class="sample-copy">
+        <h2>Try it with<br><em>one word.</em></h2>
+        <p>Start with a word in a sentence. When it comes back for review, use it to fill in the blank.</p>
+        <a class="quiet-link" href="https://wordarrival.com/learn-korean/q.html#v2.486976c625543805.1302">Open a shareable question <span aria-hidden="true">↗</span></a>
       </div>
-      <a class="preview" href="/learn-korean/q.html#v2.630eb80db0510dc1.2301" aria-label="Try the Korean rehearsal question in your browser"><img src="/learn-korean/question-1.1.0.png" width="1128" height="838" loading="lazy" alt="The Mac app asks what 미뤘어요 means in a sentence about postponing rehearsal."></a>
-    </section>
-    <section class="install" id="install" aria-labelledby="install-title">
-      <h2 id="install-title">How to install</h2>
-      <div class="install-columns">
-        <div>
-          <h3>Mac</h3>
-          <ol>
-            <li><a href="https://github.com/WordArrival/wordarrival.com/releases/download/learn-korean-v1.1.2/WordArrival-Learn-Korean-1.1.2-arm64.dmg">Download the Mac disk image</a>. If WordArrival is running, quit it from the menu bar. Open the disk image and double-click <strong>WordArrival-Learn-Korean-1.1.2-arm64.pkg</strong>. Follow the installer to install or update the app.</li>
-            <li>After installation finishes, eject <strong>WordArrival Korean</strong> in the Finder sidebar. Then open WordArrival from <strong>Applications</strong>. Click the envelope marked <strong lang="ko">한</strong> in the menu bar and choose <strong>Study a sentence</strong>.</li>
-          </ol>
-          <p>If you already use the direct-download Mac app, choose <strong>Check for Updates…</strong> from its menu bar icon.</p>
+      <article class="card" aria-label="Interactive Korean sample">
+        <div class="card-head"><span class="card-brand"><img src="korean-demo/swallow.png" width="24" height="24" alt="">WordArrival</span><span class="mode" id="mode">Beginner · Meaning</span></div>
+        <div id="exercise" hidden>
+          <p id="sentence" class="sentence" lang="ko" tabindex="-1"></p>
+          <p class="ask" id="ask"></p>
+          <div id="options" class="options" role="group" aria-labelledby="ask"></div>
+          <div class="result" id="feedback" role="status" aria-atomic="true"></div>
+          <button class="next" id="next" type="button" hidden></button>
         </div>
-        <div>
-          <h3>Windows</h3>
-          <ol>
-            <li>Open <a href="https://apps.microsoft.com/store/detail/9NZ8K671JN5Z">WordArrival in the Microsoft Store</a> and install the app.</li>
-            <li>Launch WordArrival from the Start menu. Double-click its icon near the clock to try a question. If you don’t see it, open the hidden icons.</li>
-          </ol>
-        </div>
-      </div>
-    </section>
-  </main>
-  <footer>
-    <div class="frame footer">
-      <span>WordArrival – Learn Korean</span>
-      <a href="/mac-support.html">Mac app support</a>
-      <a href="/mac-privacy.html">Mac app privacy policy</a>
-      <a href="https://www.instagram.com/wordarrival.official/">Instagram @wordarrival.official</a>
+        <div id="no-script"><p class="sentence" lang="ko">잃어버린 <strong>우산</strong>은 분실물 센터에 있었어요.</p><p><a href="https://wordarrival.com/learn-korean/q.html#v2.486976c625543805.1302">Try a meaning question</a> or <a href="https://wordarrival.com/learn-korean/q.html#v3.486976c625543805.1320">try a review</a>.</p></div>
+      </article>
     </div>
-  </footer>
-</body>
-</html>
+  </section>
+  <section class="install wrap" id="install" aria-labelledby="install-title">
+    <div class="install-intro"><h2 id="install-title">How to install</h2><p>Choose your computer to get started.</p></div>
+    <div class="install-steps">
+      <details><summary>Mac <span class="system">Apple silicon · macOS 13+</span></summary>
+        <ol><li><a href="https://github.com/WordArrival/wordarrival.com/releases/download/learn-korean-v1.1.2/WordArrival-Learn-Korean-1.1.2-arm64.dmg">Download the disk image</a>. If WordArrival is running, quit it from the menu bar.</li><li>Open the DMG, double-click the <strong>.pkg</strong> inside, and follow the installer. Then eject the disk image.</li><li>Open WordArrival from <strong>Applications</strong>. Click the envelope marked <span lang="ko">한</span> in the menu bar and choose <strong>Study a sentence</strong>.</li></ol>
+        <p>Already installed? Choose <strong>Check for Updates…</strong> in the app menu.</p>
+      </details>
+      <details><summary>Windows <span class="system">Windows 10 or 11</span></summary>
+        <ol><li>Open <a href="https://apps.microsoft.com/store/detail/9NZ8K671JN5Z">WordArrival in the Microsoft Store</a> and install it.</li><li>Launch WordArrival from the Start menu. Double-click its icon near the clock to try a question. If the icon is hidden, expand the system tray.</li></ol>
+      </details>
+      <details><summary>Choose your study pace</summary><p>Pick Beginner, Intermediate, Advanced, or Mixed. Set the interval to 1, 5, 10, 15, 30, 45, or 60 minutes. Use <strong>Today’s review</strong> in the app menu to revisit what you studied.</p></details>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap foot"><span class="foot-name">WordArrival <span>– Learn Korean</span></span><nav aria-label="More from WordArrival"><a href="https://wordarrival.com/mac-support.html">Support</a><a href="https://wordarrival.com/mac-privacy.html">Privacy</a><a href="https://www.instagram.com/wordarrival.official/">Instagram</a><a href="https://buymeacoffee.com/sungwan">Buy me a coffee</a></nav></div></footer>
+<script>
+const film = document.getElementById('film');
+const cover = document.getElementById('play');
+const screen = film.parentElement;
+const source = film.querySelector('source');
+const fallback = document.getElementById('video-fallback');
+let playbackFailed = false;
+function nativeControls() {
+  screen.classList.remove('at-rest');
+  cover.hidden = true;
+  film.controls = true;
+}
+function showError() {
+  playbackFailed = true;
+  nativeControls();
+  fallback.hidden = false;
+}
+function readyToPlay() {
+  if (playbackFailed) return;
+  film.controls = false;
+  screen.classList.add('at-rest');
+  cover.hidden = false;
+}
+film.addEventListener('error', showError);
+source.addEventListener('error', showError);
+film.addEventListener('play', nativeControls);
+film.addEventListener('ended', () => {
+  document.getElementById('play-text').textContent = 'Replay the demo';
+  document.getElementById('sound-note').hidden = true;
+  document.getElementById('after-film').hidden = false;
+  readyToPlay();
+});
+cover.addEventListener('click', async () => {
+  nativeControls();
+  try {
+    if (film.ended) film.currentTime = 0;
+    await film.play();
+    film.focus({preventScroll:true});
+  } catch {
+    showError();
+  }
+});
+if (film.error || !film.canPlayType('video/mp4')) showError();
+else readyToPlay();
+
+const sample = {"first": {"prompt": "잃어버린 우산은 분실물 센터에 있었어요.", "target": "우산", "answer": "umbrella", "translation": "I found my missing umbrella at the lost and found.", "choices": ["apron", "umbrella", "handbook", "torch"]}, "review": {"prompt": "____ 하나를 같이 쓰고 걸었더니 둘 다 한쪽 어깨가 젖었다.", "target": "____", "answer": "우산", "translation": "We shared one umbrella and each got one shoulder wet.", "choices": ["창문", "장갑", "거울", "우산"]}};
+const byId = id => document.getElementById(id);
+let review = false;
+function putSentence(text,target) {
+  const at = text.indexOf(target);
+  const mark = document.createElement('strong');
+  mark.textContent = target;
+  byId('sentence').replaceChildren(text.slice(0,at),mark,text.slice(at+target.length));
+}
+function present(focus=false) {
+  const item = review ? sample.review : sample.first;
+  byId('mode').textContent = 'Beginner · ' + (review ? 'Review' : 'Meaning');
+  putSentence(item.prompt, item.target);
+  byId('ask').textContent = review ? 'Which word completes the sentence?' : 'What does “'+item.target+'” mean here?';
+  byId('feedback').replaceChildren();
+  byId('next').hidden = true;
+  byId('options').replaceChildren();
+  for (const choice of item.choices) {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.textContent = choice;
+    button.lang = review ? 'ko' : 'en';
+    button.addEventListener('click', () => {
+      for (const option of byId('options').children) {
+        option.disabled = true;
+        if (option.textContent === item.answer) option.classList.add('correct');
+        else if (option === button) option.classList.add('wrong');
+      }
+      if (review) putSentence(item.prompt.replace('____',item.answer),item.answer);
+      const message = document.createElement('strong'), translation = document.createElement('p');
+      message.textContent = (choice === item.answer ? 'That’s right! ' : 'Correct answer · ') + item.answer;
+      translation.textContent = item.translation;
+      byId('feedback').replaceChildren(message,translation);
+      byId('next').textContent = review ? 'Try again' : 'Try the review →';
+      byId('next').hidden = false;
+    });
+    byId('options').append(button);
+  }
+  if (focus) byId('sentence').focus({preventScroll:true});
+}
+present();
+byId('exercise').hidden = false;
+byId('no-script').hidden = true;
+byId('next').addEventListener('click', () => {review=!review;present(true);});
+
+</script>
+</body></html>
