@@ -38,13 +38,110 @@ footer{border-top:1px solid var(--line)}.foot{padding-block:1.6rem 2rem}.foot-na
 
 .cover-image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-1}.film-cover{isolation:isolate}.play-pill{position:relative} @media print{*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 
+.navigation {
+  column-gap: clamp(1rem, 2.2vw, 1.8rem);
+}
+.navigation nav {
+  margin-inline-start: auto;
+}
+.navigation nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+.navigation .support-link {
+  color: var(--red);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+}
+.navigation .support-link:hover { color: var(--red-dark); }
+.instagram-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  min-height: 44px;
+  padding: .35rem .85rem .35rem .45rem;
+  border: 1px solid #d297aa;
+  border-radius: 999px;
+  background: #fff0f3;
+  color: #692849;
+  font-size: .91rem;
+  font-weight: 650;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.instagram-link:hover { color: #59223e; background: #ffe0e9; border-color: #aa5577; }
+.instagram-camera {
+  display: grid;
+  place-items: center;
+  width: 27px;
+  height: 27px;
+  border-radius: 30%;
+  background: radial-gradient(ellipse at 12% 112%, #ffcf62 5%, #f27847 26%, #dc3977 54%, #92319a 82%, #653aa3);
+  color: white;
+}
+.instagram-camera > span {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 18px;
+  height: 18px;
+  border: 2px solid currentColor;
+  border-radius: 30%;
+}
+.instagram-camera > span::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border: 1.5px solid currentColor;
+  border-radius: 50%;
+  box-sizing: border-box;
+}
+.instagram-camera > span::after {
+  content: "";
+  position: absolute;
+  top: 1px;
+  right: 1px;
+  width: 2.5px;
+  height: 2.5px;
+  border-radius: 50%;
+  background: currentColor;
+}
+@media (max-width: 44rem) {
+  .navigation {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas: "brand instagram" "links links";
+    gap: 0 .5rem;
+    padding-block: .55rem .1rem;
+  }
+  .navigation .wordmark { grid-area: brand; justify-self: start; }
+  .navigation .instagram-link { grid-area: instagram; }
+  .navigation nav {
+    grid-area: links;
+    margin: 0;
+    gap: 0 clamp(.75rem, 3vw, 1.35rem);
+  }
+}
+@media (forced-colors: active) {
+  .instagram-link { border-color: LinkText; }
+  .instagram-camera { color: LinkText; }
+}
+
   </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="wrap navigation">
   <a class="wordmark" href="#main" aria-label="WordArrival home"><img src="korean-demo/swallow.png" width="42" height="42" alt=""><span>WordArrival</span></a>
-  <nav aria-label="Main navigation"><a href="#practice">Try a word</a><a href="#install">How to install</a></nav>
+  <nav aria-label="Main navigation">
+    <a href="#practice">Try a word</a>
+    <a href="#install">How to install</a>
+    <a class="support-link" href="https://buymeacoffee.com/sungwan">Support the developer</a>
+  </nav>
+  <a class="instagram-link" href="https://www.instagram.com/wordarrival.official/" aria-label="WordArrival on Instagram">
+    <span class="instagram-camera" aria-hidden="true"><span></span></span>Instagram
+  </a>
 </header>
 <main id="main">
   <section class="hero wrap" aria-labelledby="headline">
@@ -106,7 +203,7 @@ footer{border-top:1px solid var(--line)}.foot{padding-block:1.6rem 2rem}.foot-na
     </div>
   </section>
 </main>
-<footer><div class="wrap foot"><span class="foot-name">WordArrival <span>– Learn Korean</span></span><nav aria-label="More from WordArrival"><a href="https://wordarrival.com/mac-support.html">Support</a><a href="https://wordarrival.com/mac-privacy.html">Privacy</a><a href="https://www.instagram.com/wordarrival.official/">Instagram</a><a href="https://buymeacoffee.com/sungwan">Buy me a coffee</a></nav></div></footer>
+<footer><div class="wrap foot"><span class="foot-name">WordArrival <span>– Learn Korean</span></span><nav aria-label="More from WordArrival"><a href="https://wordarrival.com/mac-support.html">App support</a><a href="https://wordarrival.com/mac-privacy.html">Privacy</a><a href="https://www.instagram.com/wordarrival.official/">Instagram</a><a href="https://buymeacoffee.com/sungwan">Buy me a coffee</a></nav></div></footer>
 <script>
 const film = document.getElementById('film');
 const cover = document.getElementById('play');
